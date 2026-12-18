@@ -1,0 +1,8 @@
+{
+  "name": "PyDars Studio",
+  "description": "PDF fayllardan Python masalalarini ajratib oluvchi, o'yinli mashq darslari va har bir savol uchun videoli tushuntirish beruvchi o'quv platforma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
